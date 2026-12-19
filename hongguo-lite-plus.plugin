@@ -1,0 +1,154 @@
+#!name=红果短剧瘦身 · HongGuo Lite Plus
+#!desc=红果广告域名与广告接口拦截；需要 MITM 和信任证书。由 Surge Plus 模块转换为 Loon。
+#!author=Minis
+#!icon=https://raw.githubusercontent.com/k6nfmm7dbr-commits/hongguo-lite/main/icon.png
+#!homepage=https://github.com/k6nfmm7dbr-commits/hongguo-lite
+#!tag=去广告,红果短剧,短剧
+#!loon_version=3.2.4(787)
+# 原版：https://raw.githubusercontent.com/k6nfmm7dbr-commits/hongguo-lite/main/surge/hongguo-lite-plus.sgmodule
+# 原项目许可：MIT https://github.com/k6nfmm7dbr-commits/hongguo-lite/blob/main/LICENSE
+# 转换：保留原版域名拦截和 MITM，将 Map Local 转为 Loon reject-dict。
+# 请勿与基础版同时启用。若红果因证书校验而无法加载，请停用本插件。
+[Rule]
+# 穿山甲 SDK、广告素材、广告跳转
+DOMAIN-KEYWORD,pangolin,REJECT
+DOMAIN-SUFFIX,pglstatp-toutiao.com,REJECT
+DOMAIN-SUFFIX,pglstatp-toutiao-b.com,REJECT
+DOMAIN-KEYWORD,-ad-sign.byteimg.com,REJECT
+DOMAIN,zlink.ugsdk.cn,REJECT
+
+# Loon 无 DOMAIN-REGEX：用精确域名覆盖原正则中的一位及两位数字，
+# 包括 ads3、ads5，避免误拦 zijieapi.com 整个域名。
+DOMAIN,ads0-normal.zijieapi.com,REJECT
+DOMAIN,ads1-normal.zijieapi.com,REJECT
+DOMAIN,ads2-normal.zijieapi.com,REJECT
+DOMAIN,ads3-normal.zijieapi.com,REJECT
+DOMAIN,ads4-normal.zijieapi.com,REJECT
+DOMAIN,ads5-normal.zijieapi.com,REJECT
+DOMAIN,ads6-normal.zijieapi.com,REJECT
+DOMAIN,ads7-normal.zijieapi.com,REJECT
+DOMAIN,ads8-normal.zijieapi.com,REJECT
+DOMAIN,ads9-normal.zijieapi.com,REJECT
+DOMAIN,ads00-normal.zijieapi.com,REJECT
+DOMAIN,ads01-normal.zijieapi.com,REJECT
+DOMAIN,ads02-normal.zijieapi.com,REJECT
+DOMAIN,ads03-normal.zijieapi.com,REJECT
+DOMAIN,ads04-normal.zijieapi.com,REJECT
+DOMAIN,ads05-normal.zijieapi.com,REJECT
+DOMAIN,ads06-normal.zijieapi.com,REJECT
+DOMAIN,ads07-normal.zijieapi.com,REJECT
+DOMAIN,ads08-normal.zijieapi.com,REJECT
+DOMAIN,ads09-normal.zijieapi.com,REJECT
+DOMAIN,ads10-normal.zijieapi.com,REJECT
+DOMAIN,ads11-normal.zijieapi.com,REJECT
+DOMAIN,ads12-normal.zijieapi.com,REJECT
+DOMAIN,ads13-normal.zijieapi.com,REJECT
+DOMAIN,ads14-normal.zijieapi.com,REJECT
+DOMAIN,ads15-normal.zijieapi.com,REJECT
+DOMAIN,ads16-normal.zijieapi.com,REJECT
+DOMAIN,ads17-normal.zijieapi.com,REJECT
+DOMAIN,ads18-normal.zijieapi.com,REJECT
+DOMAIN,ads19-normal.zijieapi.com,REJECT
+DOMAIN,ads20-normal.zijieapi.com,REJECT
+DOMAIN,ads21-normal.zijieapi.com,REJECT
+DOMAIN,ads22-normal.zijieapi.com,REJECT
+DOMAIN,ads23-normal.zijieapi.com,REJECT
+DOMAIN,ads24-normal.zijieapi.com,REJECT
+DOMAIN,ads25-normal.zijieapi.com,REJECT
+DOMAIN,ads26-normal.zijieapi.com,REJECT
+DOMAIN,ads27-normal.zijieapi.com,REJECT
+DOMAIN,ads28-normal.zijieapi.com,REJECT
+DOMAIN,ads29-normal.zijieapi.com,REJECT
+DOMAIN,ads30-normal.zijieapi.com,REJECT
+DOMAIN,ads31-normal.zijieapi.com,REJECT
+DOMAIN,ads32-normal.zijieapi.com,REJECT
+DOMAIN,ads33-normal.zijieapi.com,REJECT
+DOMAIN,ads34-normal.zijieapi.com,REJECT
+DOMAIN,ads35-normal.zijieapi.com,REJECT
+DOMAIN,ads36-normal.zijieapi.com,REJECT
+DOMAIN,ads37-normal.zijieapi.com,REJECT
+DOMAIN,ads38-normal.zijieapi.com,REJECT
+DOMAIN,ads39-normal.zijieapi.com,REJECT
+DOMAIN,ads40-normal.zijieapi.com,REJECT
+DOMAIN,ads41-normal.zijieapi.com,REJECT
+DOMAIN,ads42-normal.zijieapi.com,REJECT
+DOMAIN,ads43-normal.zijieapi.com,REJECT
+DOMAIN,ads44-normal.zijieapi.com,REJECT
+DOMAIN,ads45-normal.zijieapi.com,REJECT
+DOMAIN,ads46-normal.zijieapi.com,REJECT
+DOMAIN,ads47-normal.zijieapi.com,REJECT
+DOMAIN,ads48-normal.zijieapi.com,REJECT
+DOMAIN,ads49-normal.zijieapi.com,REJECT
+DOMAIN,ads50-normal.zijieapi.com,REJECT
+DOMAIN,ads51-normal.zijieapi.com,REJECT
+DOMAIN,ads52-normal.zijieapi.com,REJECT
+DOMAIN,ads53-normal.zijieapi.com,REJECT
+DOMAIN,ads54-normal.zijieapi.com,REJECT
+DOMAIN,ads55-normal.zijieapi.com,REJECT
+DOMAIN,ads56-normal.zijieapi.com,REJECT
+DOMAIN,ads57-normal.zijieapi.com,REJECT
+DOMAIN,ads58-normal.zijieapi.com,REJECT
+DOMAIN,ads59-normal.zijieapi.com,REJECT
+DOMAIN,ads60-normal.zijieapi.com,REJECT
+DOMAIN,ads61-normal.zijieapi.com,REJECT
+DOMAIN,ads62-normal.zijieapi.com,REJECT
+DOMAIN,ads63-normal.zijieapi.com,REJECT
+DOMAIN,ads64-normal.zijieapi.com,REJECT
+DOMAIN,ads65-normal.zijieapi.com,REJECT
+DOMAIN,ads66-normal.zijieapi.com,REJECT
+DOMAIN,ads67-normal.zijieapi.com,REJECT
+DOMAIN,ads68-normal.zijieapi.com,REJECT
+DOMAIN,ads69-normal.zijieapi.com,REJECT
+DOMAIN,ads70-normal.zijieapi.com,REJECT
+DOMAIN,ads71-normal.zijieapi.com,REJECT
+DOMAIN,ads72-normal.zijieapi.com,REJECT
+DOMAIN,ads73-normal.zijieapi.com,REJECT
+DOMAIN,ads74-normal.zijieapi.com,REJECT
+DOMAIN,ads75-normal.zijieapi.com,REJECT
+DOMAIN,ads76-normal.zijieapi.com,REJECT
+DOMAIN,ads77-normal.zijieapi.com,REJECT
+DOMAIN,ads78-normal.zijieapi.com,REJECT
+DOMAIN,ads79-normal.zijieapi.com,REJECT
+DOMAIN,ads80-normal.zijieapi.com,REJECT
+DOMAIN,ads81-normal.zijieapi.com,REJECT
+DOMAIN,ads82-normal.zijieapi.com,REJECT
+DOMAIN,ads83-normal.zijieapi.com,REJECT
+DOMAIN,ads84-normal.zijieapi.com,REJECT
+DOMAIN,ads85-normal.zijieapi.com,REJECT
+DOMAIN,ads86-normal.zijieapi.com,REJECT
+DOMAIN,ads87-normal.zijieapi.com,REJECT
+DOMAIN,ads88-normal.zijieapi.com,REJECT
+DOMAIN,ads89-normal.zijieapi.com,REJECT
+DOMAIN,ads90-normal.zijieapi.com,REJECT
+DOMAIN,ads91-normal.zijieapi.com,REJECT
+DOMAIN,ads92-normal.zijieapi.com,REJECT
+DOMAIN,ads93-normal.zijieapi.com,REJECT
+DOMAIN,ads94-normal.zijieapi.com,REJECT
+DOMAIN,ads95-normal.zijieapi.com,REJECT
+DOMAIN,ads96-normal.zijieapi.com,REJECT
+DOMAIN,ads97-normal.zijieapi.com,REJECT
+DOMAIN,ads98-normal.zijieapi.com,REJECT
+DOMAIN,ads99-normal.zijieapi.com,REJECT
+
+# 埋点与上报（保留原版）
+DOMAIN,mon.toutiaocloud.net,REJECT
+DOMAIN,mon.toutiaocloud.com,REJECT
+DOMAIN,i.snssdk.com,REJECT
+DOMAIN,i-lq.snssdk.com,REJECT
+DOMAIN,is.snssdk.com,REJECT
+DOMAIN,is-lq.snssdk.com,REJECT
+DOMAIN-KEYWORD,applog.fqnovel.com,REJECT
+DOMAIN-KEYWORD,-misc.fqnovel.com,REJECT
+
+[Rewrite]
+# 原 Map Local：HTTP 200 + application/json + {}
+^https://[^/]*pangolin-sdk-toutiao[^/]*/api/ad/union/sdk/ reject-dict
+^https://[^/]*\.snssdk\.com/api/ad/ reject-dict
+
+# 可选 CDN 规则，按原版保持关闭。
+# 启用时还需在 MITM 添加 *.byteimg.com、*.pglstatp-toutiao.com、*.pstatp.com
+# ^https://[^/]*\.byteimg\.com/(ad-app-package|web\.business\.image) reject
+# ^https://[^/]*\.(pglstatp-toutiao|pstatp)\.com/(obj|img)/(ad-app-package|ad)/ reject
+
+[MITM]
+hostname = *.pangolin-sdk-toutiao.com, *.pangolin-sdk-toutiao-b.com, *.pangolin-sdk-toutiao1.com, *.snssdk.com
