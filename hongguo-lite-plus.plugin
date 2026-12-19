@@ -5,6 +5,7 @@
 #!homepage=https://github.com/k6nfmm7dbr-commits/hongguo-lite
 #!tag=去广告,红果短剧,短剧
 #!loon_version=3.2.4(787)
+#!date=2026-12-19
 # 原版：https://raw.githubusercontent.com/k6nfmm7dbr-commits/hongguo-lite/main/surge/hongguo-lite-plus.sgmodule
 # 原项目许可：MIT https://github.com/k6nfmm7dbr-commits/hongguo-lite/blob/main/LICENSE
 # 转换：保留原版域名拦截和 MITM，将 Map Local 转为 Loon reject-dict。
@@ -129,6 +130,21 @@ DOMAIN,ads96-normal.zijieapi.com,REJECT
 DOMAIN,ads97-normal.zijieapi.com,REJECT
 DOMAIN,ads98-normal.zijieapi.com,REJECT
 DOMAIN,ads99-normal.zijieapi.com,REJECT
+
+# 补充字节广告投放域名（normal-lf / normal-lq）
+# 参考：https://raw.githubusercontent.com/GooseAgentAI/ProxyRule/refs/heads/main/QuantumultX/hongguo-ads/hongguo-ads.list
+DOMAIN,ads0-normal-lf.zijieapi.com,REJECT
+DOMAIN,ads1-normal-lf.zijieapi.com,REJECT
+DOMAIN,ads2-normal-lf.zijieapi.com,REJECT
+DOMAIN,ads3-normal-lf.zijieapi.com,REJECT
+DOMAIN,ads4-normal-lf.zijieapi.com,REJECT
+DOMAIN,ads5-normal-lf.zijieapi.com,REJECT
+DOMAIN,ads0-normal-lq.zijieapi.com,REJECT
+DOMAIN,ads1-normal-lq.zijieapi.com,REJECT
+DOMAIN,ads2-normal-lq.zijieapi.com,REJECT
+DOMAIN,ads3-normal-lq.zijieapi.com,REJECT
+DOMAIN,ads4-normal-lq.zijieapi.com,REJECT
+DOMAIN,ads5-normal-lq.zijieapi.com,REJECT
 
 # 埋点与上报（保留原版）
 DOMAIN,mon.toutiaocloud.net,REJECT
